@@ -1,4 +1,4 @@
-# 👥 Want to join the fun?
+## 👥 Want to join the fun?
 ### Submit Ideas: [Open an issue](https://github.com/VodLM/vod/issues). and share your reflections.
 * Provide Feedback: Engage in the [community forum](https://chat.openai.com/#).
 * Collaborate: Join us on [Discord](https://chat.openai.com/#).
