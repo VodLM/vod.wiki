@@ -1,1 +1,0 @@
-Provide a brief and sparkling overview of the project's goals and the purpose of this Wiki page.
