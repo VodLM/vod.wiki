@@ -7,9 +7,6 @@ Welcome to the **Project Ideas Wiki** for VOD. Let's get together and build! �
 3. [💡 Current Ideas](#-current-ideas)
    - [🔧 In Progress](#-in-progress)
    - [🤔 Under Consideration](#-under-consideration)
-   - [✅ Completed](#-completed)
-4. [🗄️ Archived Ideas](#️-archived-ideas)
-5. [👥 How to Contribute](#-how-to-contribute)
 
 ## 🌟 Introduction
 
@@ -39,6 +36,3 @@ Follow these simple steps to submit your brilliant ideas:
 | Benchmark Search API's   | [Benchmarking different backend search APIs](https://towardsdatascience.com/milvus-pinecone-vespa-weaviate-vald-gsi-what-unites-these-buzz-words-and-what-makes-each-9c65a3bd0696)  | [Discuss](#)|
 | Local Inference   | [Run a model locally (requires M1 or M2 chip)](https://gist.github.com/Manoz/7113472524b611e9a5da714522b701ae)  | [Discuss](#)|
 
-## 👥 How to Contribute
-
-Want to join the fun? Here's how you can contribute:
