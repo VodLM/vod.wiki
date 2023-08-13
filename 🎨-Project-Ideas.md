@@ -1,4 +1,4 @@
-### Welcome to the Project Ideas Wiki for VOD. Let's get together and build! 🚀
+Welcome to the **Project Ideas Wiki** for VOD. Let's get together and build! 🚀
 
 ## 📚 Table of Contents
 
