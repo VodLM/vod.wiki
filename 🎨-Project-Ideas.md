@@ -10,7 +10,7 @@ Welcome to the **Project Ideas Wiki** for VOD. Let's get together and build! �
 
 ## 🌟 Introduction
 
-Provide a brief and sparkling overview of the project's goals and the purpose of this Wiki page.
+TODO: Provide a brief and sparkling overview of the project's goals and the purpose of this Wiki page.
 
 ## 📝 Guidelines for Submitting Ideas
 
